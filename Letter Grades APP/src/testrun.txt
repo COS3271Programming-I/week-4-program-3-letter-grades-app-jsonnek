@@ -1,0 +1,5 @@
+/Users/jonathansonnek/Library/Java/JavaVirtualMachines/openjdk-25.0.1/Contents/Home/bin/java -javaagent:/Applications/IntelliJ IDEA.app/Contents/lib/idea_rt.jar=53677 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/jonathansonnek/Documents/GitHub/week-4-program-3-letter-grades-app-jsonnek/out/production/Letter Grades APP Main
+Enter your score (0-100): 77
+Grade = C+
+
+Process finished with exit code 0
